@@ -30,7 +30,7 @@
 
 1. 克隆仓库
 ```bash
-git clone https://github.com/JIAYUNDA/tank-battle.git
+git clone https://github.com/jia-yunda/tank-battle.git
 ```
 
 2. 直接在浏览器中打开 `index.html` 即可开始游戏！
